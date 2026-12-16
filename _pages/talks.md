@@ -11,6 +11,8 @@ nav_order: 3
 
 ## Upcoming
 
+- **Contributed talk** at the [American Causal Inference Conference (ACIC 2027)](https://sci-info.org/2027-meeting/)<br>February 8–11, 2027, Pittsburgh, Pennsylvania
+
 ## Past
 
 - **Talk** at the [Causal Data Science Meeting (CDSM 2026)](https://www.causalscience.org)<br>November 2026, Online
